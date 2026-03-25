@@ -1,3 +1,4 @@
+-- motorsport-data-pipeline v0.1.1
 PRAGMA foreign_keys = ON;
 
 CREATE TABLE IF NOT EXISTS championships (

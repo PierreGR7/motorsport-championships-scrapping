@@ -7,6 +7,8 @@ from pathlib import Path
 
 import pandas as pd
 
+__version__ = "0.1.1"
+
 SCHEMA_PATH = Path(__file__).resolve().parent / "schema.sql"
 
 CHAMPIONSHIP_COLS = [

@@ -17,6 +17,8 @@ from scrapers.circuits_scraper import scrape_circuit_lists
 from scrapers.teams_scraper import run_registered_team_scrapers
 from scrapers.wiki_scraper import scrape_wiki_championship_lists
 
+__version__ = "0.1.1"
+
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build motorsport processed datasets and SQLite DB.")

@@ -1,5 +1,7 @@
 # motorsport-data-pipeline
 
+**Version : 0.1.1**
+
 Pipeline ETL pour collecter des données structurées sur les championnats, équipes, circuits et événements du sport automobile (sources Wikipedia en priorité, extension vers sites officiels).
 
 ## Prérequis

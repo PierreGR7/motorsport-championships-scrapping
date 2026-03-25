@@ -9,8 +9,10 @@ from typing import Any
 import requests
 from bs4 import BeautifulSoup
 
+__version__ = "0.1.1"
+
 USER_AGENT = (
-    "motorsport-data-pipeline/0.1 (+https://github.com; educational data pipeline)"
+    "motorsport-data-pipeline/0.1.1 (+https://github.com; educational data pipeline)"
 )
 
 

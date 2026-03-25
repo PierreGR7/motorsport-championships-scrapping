@@ -8,6 +8,8 @@ import pandas as pd
 
 from scrapers.base import fetch_html, parse_wikitables_to_records
 
+__version__ = "0.1.1"
+
 # PRD URLs (List_of_* ) often 404 after Wikipedia moves — use equivalent pages with wikitables.
 WIKI_CHAMPIONSHIP_LISTS: list[tuple[str, str]] = [
     ("motor_racing_overview", "https://en.wikipedia.org/wiki/Auto_racing"),

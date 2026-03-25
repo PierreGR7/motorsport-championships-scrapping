@@ -8,6 +8,8 @@ import pandas as pd
 
 from scrapers.base import fetch_html, parse_wikitables_to_records
 
+__version__ = "0.1.1"
+
 # Broad list pages; adjust if Wikipedia titles change.
 CIRCUIT_LIST_PAGES: list[tuple[str, str]] = [
     ("motor_racing_circuits", "https://en.wikipedia.org/wiki/List_of_motor_racing_circuits"),

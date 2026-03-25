@@ -9,6 +9,8 @@ import pandas as pd
 
 from scrapers.base import fetch_html, parse_wikitables_to_records
 
+__version__ = "0.1.1"
+
 
 def _table_records_to_team_rows(
     records: list[dict],

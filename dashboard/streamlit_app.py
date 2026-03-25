@@ -9,6 +9,8 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
+__version__ = "0.1.1"
+
 ROOT = Path(__file__).resolve().parents[1]
 DB_PATH = ROOT / "database" / "motorsport.db"
 
@@ -53,6 +55,7 @@ def main() -> None:
         return
 
     with st.sidebar:
+        st.caption(f"v{__version__}")
         st.header("Filtres")
         cats = sorted(ch["category"].dropna().unique().tolist()) if not ch.empty else []
         cat_pick = st.multiselect("Catégorie (championnats)", cats, default=cats[: min(3, len(cats))] if cats else [])
